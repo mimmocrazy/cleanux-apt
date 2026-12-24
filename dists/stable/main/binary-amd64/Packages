@@ -1,0 +1,17 @@
+Package: cleanux
+Version: 1.1.0
+Architecture: amd64
+Maintainer: cleanux
+Installed-Size: 10547
+Depends: pkexec | policykit-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Conflicts: c-leanux
+Replaces: c-leanux
+Filename: pool/main/c/cleanux/cleanux_1.1.0_amd64.deb
+Size: 3662004
+MD5sum: c6bad39c0eb11166053fce0e1ac47270
+SHA1: a1aeb5672d81471f0eac20fb51135137a8483a6a
+SHA256: 110a270460d8d873dca87729dd6ddf2f1747051ccd14eefd51b1e4a4edd00908
+Priority: optional
+Description: Your Linux system. Clean and transparent.
+ CLeanux brings a readable process manager, transparent cleanup, service management and package auditing into one app, and never deletes anything without a preview and explicit confirmation.
+

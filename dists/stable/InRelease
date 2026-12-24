@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Thu, 24 Dec 2026 16:22:32 +0000
+Description: CLeanux apt repository
+Label: CLeanux
+Origin: CLeanux
+Suite: stable
+MD5Sum:
+ be8b9f419c123171faaa017ccf423efa              174 Release
+ 53fa916eae5013c33fb9f589d63a3ef9              691 main/binary-amd64/Packages
+ 1f371f08177a709dd4bb1ecfa08c0187              486 main/binary-amd64/Packages.gz
+SHA1:
+ ca7e573b174ac492aa93b8e82e47c457e53a916e              174 Release
+ f6930306848f9ca87b44bb3dc10af84c29c0f3a6              691 main/binary-amd64/Packages
+ d63c28e11e6c8d017f6323d82dd44fdff5bc8472              486 main/binary-amd64/Packages.gz
+SHA256:
+ 7014b847979906f545c1dfb8eab37c26667b9e73c23cf17de5013e3b962238d6              174 Release
+ 47e7f2dcaa10f20f6fdf4053dea8d285846929d30d47af3bf047e34d106a68b6              691 main/binary-amd64/Packages
+ ae400fb6a40ee1b13e948be1801f3749fc0736e000c1a3575195bd671a9b1058              486 main/binary-amd64/Packages.gz
+SHA512:
+ 86657796d42d847e71bb919aecfd9c5136dba70a6f3ab2696e70ed2ff922177ee2337a4177f3fa6336a05cb29a3e4a47cc9c0c0fda6d3048cf7f686e7010d7c7              174 Release
+ 4e13b46bd35f86ba8e72e0218c8bda41630b47cc186b5e2b53695b0ca16b5a74cea6cfd13fac6dc6f660beff6beeee3475b235da8c18fa0853a2f6ed1abd78ef              691 main/binary-amd64/Packages
+ baff8675d9379f3ee518bbadcd40b07f697fbbf9fa6939335dadcc7aa199824ea430e3ee86362438bdc5e6919a0a9eca7a8a342afdaa52a716e90827cf82a7ae              486 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQRVL8YBGqj2lpJHyOI7nDpwVLkqQUCay1GyAAKCRCI7nDpwVLk
+qasxAQDSkvRAnC0Fu7rWQPPMF2merFWJVn59dpL7zVXfRr9GYgEArf25DEJroxlT
+Sg2m9GTTr+i3+do+JWkqFhydsMhXFgg=
+=y1IT
+-----END PGP SIGNATURE-----
