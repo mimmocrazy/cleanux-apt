@@ -1,17 +1,25 @@
 Package: cleanux
-Version: 1.1.0
+Version: 1.1.1
 Architecture: amd64
-Maintainer: cleanux
-Installed-Size: 10547
+Maintainer: The CLeanux project
+Installed-Size: 11003
 Depends: pkexec | policykit-1, libwebkit2gtk-4.1-0, libgtk-3-0
 Conflicts: c-leanux
 Replaces: c-leanux
-Filename: pool/main/c/cleanux/cleanux_1.1.0_amd64.deb
-Size: 3662004
-MD5sum: c6bad39c0eb11166053fce0e1ac47270
-SHA1: a1aeb5672d81471f0eac20fb51135137a8483a6a
-SHA256: 110a270460d8d873dca87729dd6ddf2f1747051ccd14eefd51b1e4a4edd00908
+Filename: pool/main/c/cleanux/cleanux_1.1.1_amd64.deb
+Size: 3694294
+MD5sum: c5425685803e820cdf272dbd594b90e3
+SHA1: 5753f11b230f0ee79c9fd27b72de8948541792ce
+SHA256: 56da8716cf407a5ab535bd6d622896596c19690be0fe97164d6cfa30b0e793b9
+Section: utils
 Priority: optional
-Description: Your Linux system. Clean and transparent.
- CLeanux brings a readable process manager, transparent cleanup, service management and package auditing into one app, and never deletes anything without a preview and explicit confirmation.
+Homepage: https://cleanux.pages.dev
+Description: See what fills your disk, and choose what to free
+ CLeanux is a system manager and cleaner that shows you everything before it touches anything. Each number is measured on your computer, and nothing is deleted until you have seen it in a list and confirmed.
+ .
+ It shows where the space went, what can be cleaned, which applications are running and installed, the updates from APT, DNF, Pacman, Snap and Flatpak, the open ports, and Docker.
+ .
+ The window never runs as root. When an action needs administrator rights, a small separate program does that one action, after your password.
+ .
+ On Ubuntu and Debian the package adds CLeanux's own signed repository, so that updates arrive with the system's. Removing CLeanux removes it.
 
