@@ -1,16 +1,16 @@
 Package: cleanux
-Version: 1.1.1
+Version: 1.1.2
 Architecture: amd64
 Maintainer: The CLeanux project
 Installed-Size: 11003
 Depends: pkexec | policykit-1, libwebkit2gtk-4.1-0, libgtk-3-0
 Conflicts: c-leanux
 Replaces: c-leanux
-Filename: pool/main/c/cleanux/cleanux_1.1.1_amd64.deb
-Size: 3694294
-MD5sum: c5425685803e820cdf272dbd594b90e3
-SHA1: 5753f11b230f0ee79c9fd27b72de8948541792ce
-SHA256: 56da8716cf407a5ab535bd6d622896596c19690be0fe97164d6cfa30b0e793b9
+Filename: pool/main/c/cleanux/cleanux_1.1.2_amd64.deb
+Size: 3692158
+MD5sum: 5c8902cc04841776236766b9c7d0ffaf
+SHA1: eadd6f1ece1620964cd29636e0bcb78cb8de530c
+SHA256: 561437dad5a0858d62831adcceb06587638b28bf5c24835477a78a93b9f7d19c
 Section: utils
 Priority: optional
 Homepage: https://cleanux.pages.dev
@@ -21,5 +21,5 @@ Description: See what fills your disk, and choose what to free
  .
  The window never runs as root. When an action needs administrator rights, a small separate program does that one action, after your password.
  .
- On Ubuntu and Debian the package adds CLeanux's own signed repository, so that updates arrive with the system's. Removing CLeanux removes it.
+ On Ubuntu, Debian and Fedora the package adds CLeanux's own signed repository, so that updates arrive with the system's. Removing CLeanux removes it.
 

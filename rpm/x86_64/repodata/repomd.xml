@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<repomd xmlns="http://linux.duke.edu/metadata/repo" xmlns:rpm="http://linux.duke.edu/metadata/rpm">
+  <revision>1798248420</revision>
+  <data type="primary">
+    <checksum type="sha256">a61fbf11b47737da39ef4032ef0239a9a6c9e464208aebade3a5bebd8be5a9aa</checksum>
+    <open-checksum type="sha256">5f3be6d023217224423e482b9fb0afee810d34065c3d7f9bb3be9aa9adb37a5d</open-checksum>
+    <location href="repodata/primary.xml.gz"/>
+    <timestamp>1798248420</timestamp>
+    <size>1107</size>
+    <open-size>2206</open-size>
+  </data>
+  <data type="filelists">
+    <checksum type="sha256">bf3ea82f9a5871ef4619eab15efc1a412def93b4dc66436aa8e07ac7a3964eb5</checksum>
+    <open-checksum type="sha256">af50a2decb2c45853c75ae63de3bd10ce798c9d3ff4c293b08bab97f8fd3b0d1</open-checksum>
+    <location href="repodata/filelists.xml.gz"/>
+    <timestamp>1798248420</timestamp>
+    <size>512</size>
+    <open-size>1395</open-size>
+  </data>
+  <data type="other">
+    <checksum type="sha256">3fbfcf2a12b393095f506690ab52e2b955d496c83c4a7f7551b2f68e8eb59ff4</checksum>
+    <open-checksum type="sha256">9283ab4fb78abda616e67b33d70be91df54213d36d3aff65725db823acb1efb3</open-checksum>
+    <location href="repodata/other.xml.gz"/>
+    <timestamp>1798248420</timestamp>
+    <size>229</size>
+    <open-size>287</open-size>
+  </data>
+  <data type="appstream">
+    <checksum type="sha256">d5fa0feae92f01f76f56d6a1aec1d647ec6bf63821507617e8c70d4a5189b2a8</checksum>
+    <open-checksum type="sha256">2007c011b2bead32398690924b1c25c563282c33cb10aaadea8c6e366c2044f4</open-checksum>
+    <location href="repodata/appstream.xml.gz"/>
+    <timestamp>1798248434</timestamp>
+    <size>1994</size>
+    <open-size>10234</open-size>
+  </data>
+  <data type="appstream-icons">
+    <checksum type="sha256">f6310da5b3170f6895ac2f385f71d27d410395d5e1ea2587a88c46174ec1c2e5</checksum>
+    <open-checksum type="sha256">47b58e5693456be6bbd53c30738c13a3f5c67e793922724541aeaef3041a75f7</open-checksum>
+    <location href="repodata/appstream-icons.tar.gz"/>
+    <timestamp>1798248434</timestamp>
+    <size>25675</size>
+    <open-size>40960</open-size>
+  </data>
+</repomd>
