@@ -12,6 +12,7 @@ Name:
   C: CLeanux
 Summary:
   C: See what fills your disk, and choose what to free
+  it: Scopri cosa riempie il disco e scegli cosa liberare
 Description:
   C: >-
     <p>CLeanux is a system manager and cleaner that shows you everything before it touches anything. Each number is measured
@@ -25,6 +26,18 @@ Description:
 
     <p>The window never runs as root. When an action needs administrator rights, a small separate program does that one action,
     after your password.</p>
+  it: >-
+    <p>CLeanux tiene in ordine il computer e ti mostra tutto prima di toccare qualcosa. Ogni numero è misurato sul tuo computer,
+    e si elimina solo quello che hai visto in un elenco e confermato.</p>
+
+    <ul><li>Disco: dove è finito lo spazio, cartella per cartella</li><li>Pulizia: cache, Cestino, pacchetti scaricati, vecchie
+    revisioni Snap, runtime Flatpak inutilizzati, file grandi e cartelle di build dimenticate</li><li>Applicazioni: quelle
+    aperte e quanta memoria usano, quelle installate, quelle che partono all’accesso, e i servizi</li><li>Aggiornamenti: APT,
+    DNF, Pacman, Snap e Flatpak in un posto solo, con il motivo quando uno è bloccato</li><li>Porte: quali sono aperte, chi
+    le usa e quali si raggiungono da fuori</li><li>Docker: container, log e lo spazio che puoi liberare da immagini e volumi</li></ul>
+
+    <p>L’app non gira mai come root. Quando servono i permessi di amministratore, un piccolo programma separato chiede la
+    password e fa solo quella cosa.</p>
 Developer:
   id: org.cleanux
   name:
@@ -48,6 +61,19 @@ Keywords:
   - monitor
   - ports
   - docker
+  it:
+  - pulizia
+  - pulire
+  - disco
+  - spazio
+  - memoria
+  - cache
+  - disinstallare
+  - aggiornamenti
+  - processi
+  - porte
+  - docker
+  - cleaner
 Url:
   homepage: https://cleanux.pages.dev
   bugtracker: https://github.com/mimmocrazy/CLeanux/issues
@@ -72,10 +98,10 @@ Icon:
     height: 128
     scale: 2
   remote:
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/icons/128x128/org.cleanux.app.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/icons/128x128/org.cleanux.app.png
     width: 128
     height: 128
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/icons/128x128@2/org.cleanux.app.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/icons/128x128@2/org.cleanux.app.png
     width: 128
     height: 128
     scale: 2
@@ -96,99 +122,109 @@ Screenshots:
 - default: true
   caption:
     C: What fills the disk, and how much of it can be freed
+    it: Cosa riempie il disco e quanto puoi liberare
   thumbnails:
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-1_1248x780@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-1_1248x780@1.png
     width: 1248
     height: 780
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-1_752x470@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-1_752x470@1.png
     width: 752
     height: 470
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-1_624x390@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-1_624x390@1.png
     width: 624
     height: 390
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-1_224x140@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-1_224x140@1.png
     width: 224
     height: 140
   source-image:
-    url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-1_orig.png
+    url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-1_orig.png
     width: 1600
     height: 1000
 - caption:
     C: Running applications, by the memory they use
+    it: Le app aperte, in ordine di memoria usata
   thumbnails:
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-2_1248x780@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-2_1248x780@1.png
     width: 1248
     height: 780
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-2_752x470@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-2_752x470@1.png
     width: 752
     height: 470
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-2_624x390@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-2_624x390@1.png
     width: 624
     height: 390
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-2_224x140@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-2_224x140@1.png
     width: 224
     height: 140
   source-image:
-    url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-2_orig.png
+    url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-2_orig.png
     width: 1600
     height: 1000
 - caption:
     C: Every folder drawn as large as its size
+    it: Ogni cartella, grande quanto pesa
   thumbnails:
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-3_1248x780@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-3_1248x780@1.png
     width: 1248
     height: 780
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-3_752x470@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-3_752x470@1.png
     width: 752
     height: 470
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-3_624x390@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-3_624x390@1.png
     width: 624
     height: 390
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-3_224x140@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-3_224x140@1.png
     width: 224
     height: 140
   source-image:
-    url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-3_orig.png
+    url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-3_orig.png
     width: 1600
     height: 1000
 - caption:
     C: Each item with its path and size, before anything is deleted
+    it: Percorso e dimensione di ogni elemento, prima di eliminarlo
   thumbnails:
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-4_1248x780@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-4_1248x780@1.png
     width: 1248
     height: 780
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-4_752x470@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-4_752x470@1.png
     width: 752
     height: 470
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-4_624x390@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-4_624x390@1.png
     width: 624
     height: 390
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-4_224x140@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-4_224x140@1.png
     width: 224
     height: 140
   source-image:
-    url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-4_orig.png
+    url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-4_orig.png
     width: 1600
     height: 1000
 - caption:
     C: Updates from every package manager in one list
+    it: Tutti gli aggiornamenti in un solo elenco
   thumbnails:
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-5_1248x780@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-5_1248x780@1.png
     width: 1248
     height: 780
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-5_752x470@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-5_752x470@1.png
     width: 752
     height: 470
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-5_624x390@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-5_624x390@1.png
     width: 624
     height: 390
-  - url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-5_224x140@1.png
+  - url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-5_224x140@1.png
     width: 224
     height: 140
   source-image:
-    url: org/cleanux/app/79eb1c861397e3a8dec88c57b5609347/screenshots/image-5_orig.png
+    url: org/cleanux/app/fc42d11c4f736096d3081dd4b6e21e96/screenshots/image-5_orig.png
     width: 1600
     height: 1000
+Languages:
+- locale: en
+  percentage: 0
+- locale: it
+  percentage: 0
 Branding:
   colors:
   - type: primary
@@ -198,6 +234,16 @@ Branding:
     scheme-preference: dark
     value: '#2f2b6b'
 Releases:
+- version: 1.2.1
+  type: stable
+  unix-timestamp: 1798416000
+  description:
+    C: >-
+      <p>CLeanux now speaks Italian. It follows the language of your desktop, and you can choose another one in the new Settings.</p>
+
+      <p>Settings also has the theme and the size of the interface.</p>
+  url:
+    details: https://github.com/mimmocrazy/CLeanux/releases/tag/v1.2.1
 - version: 1.1.5
   type: stable
   unix-timestamp: 1798329600
@@ -232,14 +278,5 @@ Releases:
       removes the repository.</p>
   url:
     details: https://github.com/mimmocrazy/CLeanux/releases/tag/v1.1.2
-- version: 1.1.1
-  type: stable
-  unix-timestamp: 1798156800
-  description:
-    C: >-
-      <p>CLeanux now has a full page in the software store: logo, screenshots, description and licence. On Ubuntu and Debian,
-      new versions arrive with the system's updates.</p>
-  url:
-    details: https://github.com/mimmocrazy/CLeanux/releases/tag/v1.1.1
 ContentRating:
   oars-1.1: {}
