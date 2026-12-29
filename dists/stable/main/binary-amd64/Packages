@@ -1,16 +1,16 @@
 Package: cleanux
-Version: 1.2.1
+Version: 1.3.1
 Architecture: amd64
 Maintainer: The CLeanux project
-Installed-Size: 11116
+Installed-Size: 11511
 Depends: pkexec | policykit-1, libwebkit2gtk-4.1-0, libgtk-3-0
 Conflicts: c-leanux
 Replaces: c-leanux
-Filename: pool/main/c/cleanux/cleanux_1.2.1_amd64.deb
-Size: 3740468
-MD5sum: a2702fb93ac7d33020c0802238c705ad
-SHA1: 35a92f94df816c52887c144f3a57ffd376d33c94
-SHA256: 34d04436e913a89f453d5834c986f9158ae374ac96efd62b659bf24870146c50
+Filename: pool/main/c/cleanux/cleanux_1.3.1_amd64.deb
+Size: 3850734
+MD5sum: ddaf20fb51abe4e755adb1254f900f13
+SHA1: e9f6f225703f6765f9059bb6c9b2fded62ce623a
+SHA256: 100b06047311c64aa8acf8ca9aa288e5ac7fd462700c25ef8f2e891fb837e7fb
 Section: utils
 Priority: optional
 Homepage: https://cleanux.pages.dev
